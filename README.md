@@ -1,2 +1,2 @@
-# NanoCET-EVs-Eefractive-Index
+# NanoCET-EVs-Refractive-Index
 
